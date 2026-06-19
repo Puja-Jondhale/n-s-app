@@ -1,0 +1,186 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.header{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:90px;
+  background:#fff;
+  z-index:9999;
+  border-bottom:1px solid #eee;
+}
+
+.header-container{
+  width:95%;
+  max-width:1400px;
+  margin:auto;
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo img{
+  height:58px;
+}
+
+.nav-menu{
+  display:flex;
+  align-items:center;
+  gap:30px;
+}
+
+.nav-menu a{
+  text-decoration:none;
+  color:#222;
+  font-size:16px;
+}
+
+.nav-btn{
+  border:none;
+  background:none;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:4px;
+  font-size:16px;
+  color:#222;
+}
+
+.dropdown{
+  position:relative;
+}
+
+.dropdown:hover .dropdown-menu{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+
+.dropdown-menu{
+  position:absolute;
+  top:60px;
+  left:0;
+  background:#fff;
+  box-shadow:0 5px 25px rgba(0,0,0,.12);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(10px);
+  transition:.3s;
+  z-index:999;
+  text-align: left;
+}
+
+.dropdown-menu a{
+  display:block;
+  padding:18px 25px;
+  color:#333;
+  border-bottom:1px solid #f2f2f2;
+  transition:.3s;
+}
+
+.dropdown-menu a:hover{
+  color:#1da8ff;
+  background:#f7fbff;
+}
+
+.dropdown-menu a:active{
+  background:#2da7ff;
+  color:white;
+}
+
+/* Modules Mega Menu */
+
+.modules-menu{
+  width:1400px;
+  padding:30px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.modules-menu a{
+  border:1px solid #e7e7e7;
+  padding:22px;
+  border-radius:6px;
+  background:#fafafa;
+}
+
+/* Why Schoollog */
+
+.small-menu{
+  width:300px;
+}
+
+/* More */
+
+.more-menu{
+  width:320px;
+}
+
+/* Buttons */
+
+.header-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.login-btn,
+.demo-btn{
+  border:none;
+  background:linear-gradient(
+  90deg,
+  #4b78ff,
+  #5f90ff);
+  color:white;
+  font-size:15px;
+  padding:14px 28px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.login-btn{
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+
+.login-btn:hover,
+.demo-btn:hover{
+  opacity:.9;
+}
+
+/* Hover color */
+
+.nav-btn:hover,
+.nav-menu a:hover{
+  color:#20b5ff;
+}
+
+/* Responsive */
+
+@media(max-width:1200px){
+
+  .modules-menu{
+    width:1000px;
+    grid-template-columns:repeat(3,1fr);
+  }
+
+}
+
+@media(max-width:991px){
+
+  .nav-menu{
+    display:none;
+  }
+
+  .demo-btn{
+    display:none;
+  }
+
+}
