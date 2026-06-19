@@ -4,7 +4,7 @@ import Hero from './components/Hero'
 import ERPSoftware from './components/ERPSoftware'
 import Features from './components/Features'
 import Ecosystem from './components/EcoSystem'
-import Footer from "./components/footer";
+import Footer from "./components/Footer";
 import FAQ from './components/FAQ'
 import ChooseUs from './components/ChooseUs'
 import './App.css'
